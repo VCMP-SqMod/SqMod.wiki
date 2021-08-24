@@ -28,6 +28,7 @@ SqPlayer.AimDirection
 # See also
 
 * `property` [SqPlayer.ID](Property.SqPlayer.ID)
+* `property` [SqPlayer.AimPosition](Property.SqPlayer.AimPosition)
 
 # References
 
