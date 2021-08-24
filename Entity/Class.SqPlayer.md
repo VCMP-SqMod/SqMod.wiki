@@ -54,7 +54,6 @@ Used to represent a player instance in the game.
 * `float` [Angle](Property.SqPlayer.Angle)
 * `float` [Heading](Property.SqPlayer.Heading)
 * `integer` [Alpha](Property.SqPlayer.Alpha)
-* `Vector3` [AimPos](Property.SqPlayer.AimPos)
 * `Vector3` [AimPosition](Property.SqPlayer.AimPosition)
 * `Vector3` [AimDirection](Property.SqPlayer.AimDirection)
 * `bool` [Burning](Property.SqPlayer.Burning)
