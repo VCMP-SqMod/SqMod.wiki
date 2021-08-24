@@ -13,7 +13,7 @@ SqPlayer.AimDirection
 * **Input**:
 	* `N/A` *This property is read only.*
 * **Output**:
-	* `Vector3` *[[Insert description here]]*
+	* `Vector3` *The angle at which the player last shot.*
 * **Throws**:
 	* This property may throw errors if used on inactive players.
 
